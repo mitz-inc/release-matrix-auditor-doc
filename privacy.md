@@ -23,9 +23,8 @@ This English version is a translation provided for reference. If it differs from
 | --- | --- | --- |
 | GitHub connection: account name and type, installation ID, settings page URL, connection time | To access the repositories you allow | You disconnect the account |
 | Followed repositories: owner, name, IDs, and branch names used as stages | To know what to audit | You unfollow the repository |
-| Audit results: the Atlassian account ID of the person who ran the audit; fix version; work item keys, summaries and statuses; repository and branch names; pull request numbers, titles, states, branches, merge times and merge commit IDs | To show that person their latest result | Replaced by the next audit of the same fix version, or expires 90 days after it was saved |
 
-Audit results are shown only to the person who ran the audit. Text written by your users, such as summaries, titles and branch names, may contain personal data.
+**Audit results aren't saved on a server.** They are kept temporarily in the browser of the person who ran the audit, so that they can still be shown after moving between pages, and are removed when the browser tab is closed. They contain the fix version, work item keys, summaries and statuses, repository and branch names, and pull request details. The Atlassian account ID is also used, to keep each account's results separate.
 
 Repositories chosen on work items are saved in Jira as field values.
 
@@ -38,10 +37,10 @@ The app's stored data is kept in Atlassian's storage, in the same location as yo
 
 Your organization's admin can see the current location and the available countries and regions in Atlassian Administration. See [Atlassian's explanation](https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/).
 
-## Data the app reads but doesn't store
+## Data the app reads but doesn't save on a server
 
-- **From Jira**: work item creation dates, fix versions, field definitions, and the user's permissions. Work items are read with the permissions of the person running the audit.
-- **From GitHub**: the repositories you allow, their pull requests, and the differences between branches. GitHub's responses can include other details, such as authors, descriptions, commit messages and file changes. The app doesn't use or store them.
+- **From Jira**: work item keys, summaries, statuses and creation dates, fix versions, field definitions, and the user's permissions. Work items are read with the permissions of the person running the audit.
+- **From GitHub**: the repositories you allow, pull request details such as numbers, titles and states, and the differences between branches. GitHub's responses can include other details, such as authors, descriptions, commit messages and file changes. The app doesn't use or store them.
 
 ## GitHub authorization
 

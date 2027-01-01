@@ -61,7 +61,7 @@ Each repository can have different stages.
 1. Open the space, and select **Release Matrix Auditor**.
 2. Select a fix version, and then **Run audit**.
 
-Your latest result for each fix version is kept for 90 days, and only you can see it. Run the audit again to get the current state.
+Your result is kept until you close the browser tab, and only you can see it. To keep it longer, download it as CSV. Run the audit again to get the current state.
 
 ### Read the table
 
