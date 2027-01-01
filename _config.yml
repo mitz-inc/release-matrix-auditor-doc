@@ -1,0 +1,20 @@
+title: Release Matrix Auditor
+url: https://mitz-inc.github.io
+baseurl: /release-matrix-auditor-doc
+permalink: pretty
+
+# true にすると、下書きの帯と noindex が付く
+draft: false
+operator_name: "Mitsuru Ogawa"
+operator_name_ja: "小川 充"
+support_email: "mitsuru.ogawa.biz@gmail.com"
+effective_date: "January 1, 2027"
+effective_date_ja: "2027年1月1日"
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, lang: en }
+  - scope: { path: "ja" }
+    values: { lang: ja }
+
+exclude: [README.md, package.json, package-lock.json, node_modules]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+  {% if page.lang == "ja" %}{% assign base = "/ja/" %}{% else %}{% assign base = "/" %}{% endif %}
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }}{% if page.title != site.title %} | {{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ page.description }}">
+    {% if site.draft %}<meta name="robots" content="noindex">{% endif %}
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  </head>
+  <body>
+    {% if site.draft %}<p class="draft">DRAFT</p>{% endif %}
+    <header>
+      <a class="brand" href="{{ base | relative_url }}">{{ site.title }}</a>
+      <nav>
+        <a href="{{ base | append: 'guide/' | relative_url }}">{% if page.lang == "ja" %}ガイド{% else %}Guide{% endif %}</a>
+        <a href="{{ base | append: 'privacy/' | relative_url }}">{% if page.lang == "ja" %}プライバシー{% else %}Privacy{% endif %}</a>
+        <a href="{{ base | append: 'support/' | relative_url }}">{% if page.lang == "ja" %}サポート{% else %}Support{% endif %}</a>
+        {% if page.lang == "ja" %}<a href="{{ page.url | remove_first: '/ja' | relative_url }}" lang="en">English</a>
+        {% else %}<a href="{{ page.url | prepend: '/ja' | relative_url }}" lang="ja">日本語</a>{% endif %}
+      </nav>
+    </header>
+    <main>
+{{ content }}
+    </main>
+    <footer>© {% if page.lang == "ja" %}{{ site.operator_name_ja }}{% else %}{{ site.operator_name }}{% endif %}</footer>
+  </body>
+</html>

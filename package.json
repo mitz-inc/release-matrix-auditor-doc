@@ -1,0 +1,8 @@
+{
+  "name": "release-matrix-auditor-doc",
+  "private": true,
+  "scripts": {
+    "dev": "jekyll serve --livereload",
+    "build": "jekyll build"
+  }
+}
