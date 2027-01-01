@@ -29,6 +29,15 @@ Audit results are shown only to the person who ran the audit. Text written by yo
 
 Repositories chosen on work items are saved in Jira as field values.
 
+## Where data is stored
+
+The app's stored data is kept in Atlassian's storage, in the same location as your Jira data.
+
+- If your organization has chosen a country or region for its Jira data, the app's data is stored there. If you move your Jira data, the app's data moves with it.
+- If no location has been chosen, Atlassian assigns one from several countries and regions, and it may change.
+
+Your organization's admin can see the current location and the available countries and regions in Atlassian Administration. See [Atlassian's explanation](https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/).
+
 ## Data the app reads but doesn't store
 
 - **From Jira**: work item creation dates, fix versions, field definitions, and the user's permissions. Work items are read with the permissions of the person running the audit.
@@ -48,6 +57,10 @@ Audits use short-lived access tokens issued to the GitHub App. They are held in 
 We don't share data with anyone else, unless the law requires it.
 
 CSV files are created in your browser and saved to your device.
+
+## Responsibility for data
+
+We, not Atlassian, are responsible for how the app handles data. The providers of Jira and GitHub are responsible for how those services handle data.
 
 ## Logs
 
